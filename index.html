@@ -43,7 +43,6 @@
 <body>
     <h1>Power Calculation</h1>
     <form method="post">
-        {% csrf_token %}
         <div >
         <label for ='current'>Current: &emsp;&emsp;&emsp;&emsp;&emsp;</label>
         <input type="number" id="current" name="current" value="{{i}}"/>(in A)<br>
@@ -54,7 +53,7 @@
         </div>&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
         <button type="submit" value="Calculate" style="font-family:Lucida Calligraphy">Calculate Power</button>
     <div style="margin-top: 20px;">
-            Power produced:&emsp;<input type="text" value="{{power}}" onclick="calculate()">(in W)<br>
+            Power produced:&emsp;<input type="text" onclick="calculate()">(in W)<br>
     </div>
     </form>
 </body>
